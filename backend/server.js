@@ -11,6 +11,7 @@ import orderRouter from "./routes/orderRoute.js";
 
 //app congig
 const app = express();
+app.set("trust proxy", 1); 
 const port = process.env.PORT || 4000;
 connectDB()
 connectCloudinary()
