@@ -4,8 +4,7 @@ import { ShopContext } from "../context/ShopContext";
 import toast from "react-hot-toast";
 
 const Login = () => {
-  const { backendUrl, token, setToken, navigate } =
-    useContext(ShopContext);
+  const { backendUrl, loginUser, navigate } = useContext(ShopContext);
 
   const [currentState, setCurrentState] = useState("LOGIN");
 
@@ -38,8 +37,7 @@ const Login = () => {
         );
 
         if (response.data.success) {
-          setToken(response.data.token);
-          localStorage.setItem("token", response.data.token);
+          await loginUser(response.data.token);
           navigate("/");
         } else {
           toast.error(response.data.message);
@@ -55,8 +53,7 @@ const Login = () => {
         );
 
         if (response.data.success) {
-          setToken(response.data.token);
-          localStorage.setItem("token", response.data.token);
+          await loginUser(response.data.token);
           navigate("/");
         } else {
           toast.error(response.data.message);

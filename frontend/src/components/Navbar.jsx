@@ -7,19 +7,17 @@ const Navbar = () => {
     const [openModal, setOpenModal] = useState(false);
     const {
         setShowSearch,
-        setToken,
         setCartItems,
         getCartCount,
         token,
         navigate,
+        logout ,
     } = useContext(ShopContext);
 
-    const logout = () => {
-        navigate("/login");
-        localStorage.removeItem("token");
-        setToken("");
-        setCartItems({});
-    };
+  const logoutAndGo = () => {
+  logout();
+  navigate("/login");
+};
     return (
         <header>
             <nav className='flex relative z-50 items-center justify-between py-5 font-medium'>
@@ -77,7 +75,7 @@ const Navbar = () => {
                                         Orders
                                     </p>
                                     <p
-                                        onClick={logout}
+                                        onClick={logoutAndGo}
                                         className='cursor-pointer hover:text-black'
                                     >
                                         Logout

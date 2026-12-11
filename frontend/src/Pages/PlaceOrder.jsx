@@ -1,4 +1,4 @@
-import React, { useContext, useState } from "react";
+import React, { useContext, useEffect, useState } from "react";
 import Title from "../components/Title";
 import CartTotal from "../components/CartTotal";
 import { assets } from "../assets/assets";
@@ -31,6 +31,14 @@ const PlaceOrder = () => {
     country: "",
     phone: "",
   });
+  
+  useEffect(() => {
+    if (!token) {
+      navigate("/login", { state: { from: "/place-order" } });
+    }
+  }, [token, navigate]);
+
+  if (!token) return null;
 
   const onChangeHandler = (e) => {
     const { name, value } = e.target;
