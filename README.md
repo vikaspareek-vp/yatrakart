@@ -15,11 +15,54 @@
   <strong>Payments:</strong> Stripe &nbsp; | &nbsp;
   <strong>Images:</strong> Cloudinary
 </p>
+
 <p>
- <a href="https://yatrakart.vercel.app">🌐 Live Customer Website</a>
-&nbsp; | &nbsp;
-<a href="https://yatrakart-admin.vercel.app">🔐 Admin Dashboard</a>
+  <a href="https://yatrakart.vercel.app">🌐 Live Customer Website</a>
+  &nbsp; | &nbsp;
+  <a href="https://yatrakart-admin.vercel.app">🔐 Admin Dashboard</a>
 </p>
+
+<hr>
+
+<h2>💳 Demo Payment (Stripe Test Mode)</h2>
+
+<p>
+  YatraKart uses <strong>Stripe Test Mode</strong>. No real money is charged.
+  Use the test card below at checkout:
+</p>
+
+<table>
+  <tr>
+    <th>Field</th>
+    <th>Value</th>
+  </tr>
+  <tr>
+    <td>Card Number</td>
+    <td><code>4242 4242 4242 4242</code></td>
+  </tr>
+  <tr>
+    <td>Expiry Date</td>
+    <td>Any future date (e.g., <code>12/34</code>)</td>
+  </tr>
+  <tr>
+    <td>CVC</td>
+    <td>Any 3 digits (e.g., <code>123</code>)</td>
+  </tr>
+  <tr>
+    <td>ZIP / Postal Code</td>
+    <td>Any value (e.g., <code>12345</code>)</td>
+  </tr>
+</table>
+
+<p>
+  <strong>Test a declined payment:</strong> use <code>4000 0000 0000 9995</code>.
+</p>
+
+<p>
+  <strong>Note:</strong> This card works only when the backend uses a
+  Stripe test secret key (starts with <code>sk_test_</code>).
+</p>
+
 <hr>
 
 <h2>📌 About the Project</h2>
@@ -42,126 +85,35 @@
 <h3>🛒 Customer Features</h3>
 
 <ul>
-  <li>
-    <strong>Product Browsing</strong> — Browse the latest collections and
-    best-selling products.
-  </li>
-
-  <li>
-    <strong>Product Search</strong> — Search products by name using the
-    global search bar.
-  </li>
-
-  <li>
-    <strong>Category Filtering</strong> — Filter products by category such as
-    Men, Women, and Kids.
-  </li>
-
-  <li>
-    <strong>Subcategory Filtering</strong> — Further filter products by
-    Topwear, Bottomwear, and Winterwear.
-  </li>
-
-  <li>
-    <strong>Product Sorting</strong> — Sort products by price from low to high
-    or high to low.
-  </li>
-
-  <li>
-    <strong>Product Details</strong> — View product images, descriptions,
-    prices, available sizes, and related products.
-  </li>
-
-  <li>
-    <strong>Shopping Cart</strong> — Add products with selected sizes, update
-    quantities, and remove items.
-  </li>
-
-  <li>
-    <strong>Persistent Cart</strong> — Authenticated users' carts are stored
-    in MongoDB and restored after login.
-  </li>
-
-  <li>
-    <strong>User Authentication</strong> — Register and log in using JWT-based
-    authentication.
-  </li>
-
-  <li>
-    <strong>User Profile</strong> — View account information such as name and
-    email.
-  </li>
-
-  <li>
-    <strong>Checkout</strong> — Enter delivery information and choose a
-    payment method.
-  </li>
-
-  <li>
-    <strong>Cash on Delivery</strong> — Place orders using COD.
-  </li>
-
-  <li>
-    <strong>Stripe Payments</strong> — Complete online payments using
-    Stripe Checkout.
-  </li>
-
-  <li>
-    <strong>Order History</strong> — View previously placed orders and their
-    details.
-  </li>
-
-  <li>
-    <strong>Order Tracking</strong> — View the current status of an order.
-  </li>
-
-  <li>
-    <strong>Responsive Design</strong> — Customer interface works across
-    desktop and mobile screen sizes.
-  </li>
+  <li><strong>Product Browsing</strong> — Browse the latest collections and best-selling products.</li>
+  <li><strong>Product Search</strong> — Search products by name using the global search bar.</li>
+  <li><strong>Category Filtering</strong> — Filter products by category such as Men, Women, and Kids.</li>
+  <li><strong>Subcategory Filtering</strong> — Further filter products by Topwear, Bottomwear, and Winterwear.</li>
+  <li><strong>Product Sorting</strong> — Sort products by price from low to high or high to low.</li>
+  <li><strong>Product Details</strong> — View product images, descriptions, prices, available sizes, and related products.</li>
+  <li><strong>Shopping Cart</strong> — Add products with selected sizes, update quantities, and remove items.</li>
+  <li><strong>Persistent Cart</strong> — Guest carts are saved locally and survive page refreshes. Authenticated users' carts are stored in MongoDB and restored after login.</li>
+  <li><strong>User Authentication</strong> — Register and log in using JWT-based authentication.</li>
+  <li><strong>User Profile</strong> — View account information such as name and email.</li>
+  <li><strong>Checkout</strong> — Enter delivery information and choose a payment method. Login is required.</li>
+  <li><strong>Cash on Delivery</strong> — Place orders using COD.</li>
+  <li><strong>Stripe Payments</strong> — Complete online payments using Stripe Checkout.</li>
+  <li><strong>Order History</strong> — View previously placed orders and their details.</li>
+  <li><strong>Order Tracking</strong> — View the current status of an order.</li>
+  <li><strong>Responsive Design</strong> — Customer interface works across desktop and mobile screen sizes.</li>
 </ul>
-
 
 <h3>🔑 Admin Features</h3>
 
 <ul>
-  <li>
-    <strong>Admin Authentication</strong> — Secure login for administrators.
-  </li>
-
-  <li>
-    <strong>Add Products</strong> — Add products with name, description,
-    price, category, subcategory, sizes, images, and bestseller status.
-  </li>
-
-  <li>
-    <strong>Product Management</strong> — View products currently available
-    in the store.
-  </li>
-
-  <li>
-    <strong>Delete Products</strong> — Remove products using their MongoDB
-    product ID.
-  </li>
-
-  <li>
-    <strong>Cloudinary Uploads</strong> — Product images are uploaded and
-    hosted using Cloudinary.
-  </li>
-
-  <li>
-    <strong>Order Management</strong> — View customer orders and order details.
-  </li>
-
-  <li>
-    <strong>Order Status Updates</strong> — Update order status from the
-    admin dashboard.
-  </li>
-
-  <li>
-    <strong>Cart Synchronization</strong> — When a product is deleted,
-    it is also removed from users' saved carts.
-  </li>
+  <li><strong>Admin Authentication</strong> — Secure login for administrators.</li>
+  <li><strong>Add Products</strong> — Add products with name, description, price, category, subcategory, sizes, images, and bestseller status.</li>
+  <li><strong>Product Management</strong> — View products currently available in the store.</li>
+  <li><strong>Delete Products</strong> — Remove products using their MongoDB product ID.</li>
+  <li><strong>Cloudinary Uploads</strong> — Product images are uploaded and hosted using Cloudinary.</li>
+  <li><strong>Order Management</strong> — View customer orders and order details.</li>
+  <li><strong>Order Status Updates</strong> — Update order status from the admin dashboard.</li>
+  <li><strong>Cart Synchronization</strong> — When a product is deleted, it is also removed from users' saved carts.</li>
 </ul>
 
 <hr>
@@ -183,7 +135,7 @@ Select Size
  ↓
 Add to Cart
  ↓
-Checkout
+Checkout (login required)
  ↓
 COD / Stripe
  ↓
@@ -294,7 +246,6 @@ YatraKart/
 <h2>💻 Technology Stack</h2>
 
 <h3>Frontend</h3>
-
 <ul>
   <li>React.js</li>
   <li>React Hooks</li>
@@ -305,7 +256,6 @@ YatraKart/
 </ul>
 
 <h3>Backend</h3>
-
 <ul>
   <li>Node.js</li>
   <li>Express.js</li>
@@ -315,14 +265,12 @@ YatraKart/
 </ul>
 
 <h3>Authentication</h3>
-
 <ul>
   <li>JWT (JSON Web Tokens)</li>
   <li>bcrypt</li>
 </ul>
 
 <h3>Third-Party Services</h3>
-
 <ul>
   <li>Stripe — Online payment processing</li>
   <li>Cloudinary — Product image hosting</li>
@@ -337,259 +285,16 @@ YatraKart/
     <th>Application</th>
     <th>Purpose</th>
   </tr>
-
   <tr>
     <td><strong>Frontend</strong></td>
     <td>Customer shopping interface</td>
   </tr>
-
   <tr>
     <td><strong>Backend</strong></td>
     <td>REST API, authentication, orders, cart, products, and payments</td>
   </tr>
-
   <tr>
     <td><strong>Admin</strong></td>
     <td>Product and order management dashboard</td>
   </tr>
 </table>
-
-<hr>
-
-<h2>⚙️ Installation</h2>
-
-<h3>1. Clone the Repository</h3>
-
-<pre>
-<code>
-git clone https://github.com/vikaspareek-vp/yatrakart.git
-cd yatrakart
-</code>
-</pre>
-
-<p>
-Replace <code>YOUR_GITHUB_REPOSITORY_URL</code> with your GitHub repository URL.
-</p>
-
-
-<h3>2. Install Dependencies</h3>
-
-<p><strong>Frontend</strong></p>
-
-<pre>
-<code>
-cd frontend
-npm install
-</code>
-</pre>
-
-<p><strong>Backend</strong></p>
-
-<pre>
-<code>
-cd ../backend
-npm install
-</code>
-</pre>
-
-<p><strong>Admin</strong></p>
-
-<pre>
-<code>
-cd ../admin
-npm install
-</code>
-</pre>
-
-<hr>
-
-<h2>🔐 Environment Variables</h2>
-
-<p>
-Create a <code>.env</code> file in the <code>backend</code> directory:
-</p>
-
-<pre>
-<code>
-MONGO_URI=&lt;your-mongodb-connection-string&gt;
-JWT_SECRET=&lt;your-jwt-secret&gt;
-
-ADMIN_EMAIL=&lt;your-admin-email&gt;
-ADMIN_PASSWORD=&lt;your-admin-password&gt;
-
-STRIPE_SECRET_KEY=&lt;your-stripe-secret-key&gt;
-
-CLOUDINARY_CLOUD_NAME=&lt;your-cloudinary-cloud-name&gt;
-CLOUDINARY_API_KEY=&lt;your-cloudinary-api-key&gt;
-CLOUDINARY_API_SECRET=&lt;your-cloudinary-api-secret&gt;
-</code>
-</pre>
-
-<p>
-Create a <code>.env</code> file in the <code>frontend</code> directory:
-</p>
-
-<pre>
-<code>
-VITE_BACKEND_URL=http://localhost:4000
-</code>
-</pre>
-
-<p>
-Create a <code>.env</code> file in the <code>admin</code> directory:
-</p>
-
-<pre>
-<code>
-VITE_BACKEND_URL=http://localhost:4000
-</code>
-</pre>
-
-<p>
-<strong>Security:</strong> Never commit your <code>.env</code> files or secret
-keys to GitHub. Add them to <code>.gitignore</code>.
-</p>
-
-<hr>
-
-<h2>▶️ Running the Project</h2>
-
-<h3>Start the Backend</h3>
-
-<pre>
-<code>
-cd backend
-npm run dev
-</code>
-</pre>
-
-<p>
-The backend runs on:
-</p>
-
-<pre>
-<code>
-http://localhost:4000
-</code>
-</pre>
-
-
-<h3>Start the Customer Frontend</h3>
-
-<pre>
-<code>
-cd frontend
-npm run dev
-</code>
-</pre>
-
-
-<h3>Start the Admin Panel</h3>
-
-<pre>
-<code>
-cd admin
-npm run dev
-</code>
-</pre>
-
-<hr>
-<h2>📸 Screenshots</h2>
-
-<p>
-  Screenshots of the YatraKart customer website and admin dashboard.
-</p>
-
-<table>
-  <tr>
-    <th>Home</th>
-    <th>Collection</th>
-    <th>Product</th>
-  </tr>
-
-  <tr>
-    <td>
-      <img src="./screenshots/home.png" alt="YatraKart Home" width="300">
-    </td>
-    <td>
-      <img src="./screenshots/collection.png" alt="YatraKart Collection" width="300">
-    </td>
-    <td>
-      <img src="./screenshots/product.png" alt="YatraKart Product" width="300">
-    </td>
-  </tr>
-</table>
-
-<br>
-
-<table>
-  <tr>
-    <th>Cart</th>
-    <th>Orders</th>
-    <th>Admin Panel</th>
-  </tr>
-
-  <tr>
-    <td>
-      <img src="./screenshots/cart.png" alt="YatraKart Cart" width="300">
-    </td>
-    <td>
-      <img src="./screenshots/orders.png" alt="YatraKart Orders" width="300">
-    </td>
-    <td>
-      <img src="./screenshots/admin.png" alt="YatraKart Admin Panel" width="300">
-    </td>
-  </tr>
-</table>
-<hr>
-
-<h2>🔒 Security Practices</h2>
-
-<ul>
-  <li>Passwords are hashed using bcrypt.</li>
-  <li>JWT tokens are used for authenticated requests.</li>
-  <li>Admin authentication is handled through protected backend credentials.</li>
-  <li>Stripe secret keys are stored in environment variables.</li>
-  <li>Cloudinary credentials are stored in environment variables.</li>
-  <li>Environment files containing secrets are excluded from Git.</li>
-</ul>
-
-<hr>
-
-<h2>🔮 Future Improvements</h2>
-
-<ul>
-  <li>⭐ Product reviews and ratings</li>
-  <li>❤️ Wishlist functionality</li>
-  <li>🎟️ Discount and coupon system</li>
-  <li>📧 Email notifications for orders</li>
-  <li>📊 Sales analytics for the admin dashboard</li>
-  <li>📦 Advanced inventory management</li>
-</ul>
-
-<hr>
-
-<h2>🤝 Contributing</h2>
-
-<p>
-  Contributions, suggestions, and improvements are welcome.
-  Feel free to fork the repository and submit a pull request.
-</p>
-
-<hr>
-
-<h2>👨‍💻 Project</h2>
-
-<p>
-  <strong>YatraKart</strong> — Full-Stack E-Commerce Platform
-</p>
-
-<p>
-  Built using the MERN stack with Stripe and Cloudinary integration.
-</p>
-
-<hr>
-
-<p>
-  <strong>⭐ If you find YatraKart useful, consider giving the repository a star!</strong>
-</p>
